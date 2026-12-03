@@ -690,6 +690,21 @@
    "source": "https://rocket.new",
    "last_verified": "2026-08-04",
    "status": "unverified"
+  },
+  {
+   "id": "greta",
+   "name": "Greta",
+   "category": "tier3",
+   "free_limit": "5 credits/day on the Free plan; code viewer, 3 design systems",
+   "generosity": "limited",
+   "durability": "vc",
+   "card_required": false,
+   "commercial_use_ok": null,
+   "trains_on_your_code": null,
+   "gotchas": "Free plan has no deployment or custom domain and keeps a watermark; paid from $20/mo (Starter, 100 credits/mo)",
+   "source": "https://www.greta.sh/pricing",
+   "last_verified": "2026-12-04",
+   "status": "verified"
   }
  ]
 }

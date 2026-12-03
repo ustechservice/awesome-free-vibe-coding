@@ -6,7 +6,7 @@
 
 Maintained by [DarkDataLabs](https://darkdatalabs.com) / US_Tech. Extracted from a live operation, not scraped from a blog.
 
-![Tools](https://img.shields.io/badge/tools-41-00acb8?style=flat-square)
+![Tools](https://img.shields.io/badge/tools-42-00acb8?style=flat-square)
 ![Primary verified](https://img.shields.io/badge/%F0%9F%A7%BE_primary--verified-4-00acb8?style=flat-square)
 ![Corroborated](https://img.shields.io/badge/%E2%9C%85_corroborated-33-2ea44f?style=flat-square)
 ![Extinct tracked](https://img.shields.io/badge/extinct_tracked-15-555?style=flat-square)
@@ -211,6 +211,7 @@ Enough to evaluate, not enough to build on.
 | [v0](https://v0.dev) | $5 in monthly credits (resets each cycle); Premium $20/mo, Team $30/user | ✅ |
 | [Lovable](https://lovable.dev) | 30 credits/mo (5/day cap), then from $25/mo | ✅ |
 | [Rocket](https://rocket.new) | 20 free credits; Stripe billing, auth, multi-tenant built in; paid from $25/mo | ⏳ |
+| [Greta](https://www.greta.sh/pricing) | 5 credits/day on the Free plan (code viewer only; no deploy, custom domain or watermark removal); paid from $20/mo | 🧾 |
 | [Base44](https://base44.com) | 25 message credits/mo (Wix-owned), Starter $16/mo | ✅ |
 | [Replit](https://replit.com) | Starter tier, credits burn fast. ⚠️ "Free Mode" (Aug 19, 2026) is NOT a free tier — unmetered routine work *for paid subscribers* ($20/mo Core+, GPT-5.6, limits reset every 5 hrs); the actual free plan is unchanged | ✅ |
 | [Tencent Cloud Studio](https://cloudstudio.net) | ~1,000 points/mo 🌍 | ⏳ |
